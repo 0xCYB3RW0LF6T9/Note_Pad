@@ -2,53 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>JavaFX Notepad (NPAD)</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            background-color: #f4f6f8;
-            color: #333;
-            line-height: 1.6;
-        }
-        h1, h2, h3 {
-            color: #2c3e50;
-        }
-        .container {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-        }
-        code {
-            background-color: #eee;
-            padding: 5px;
-            border-radius: 5px;
-        }
-        pre {
-            background-color: #272822;
-            color: #f8f8f2;
-            padding: 15px;
-            border-radius: 8px;
-            overflow-x: auto;
-        }
-        ul {
-            margin-left: 20px;
-        }
-        .badge {
-            display: inline-block;
-            padding: 5px 10px;
-            background-color: #3498db;
-            color: white;
-            border-radius: 5px;
-            font-size: 14px;
-        }
-        footer {
-            margin-top: 40px;
-            font-size: 14px;
-            color: #777;
-        }
-    </style>
+ 
+    
 </head>
 <body>
 
